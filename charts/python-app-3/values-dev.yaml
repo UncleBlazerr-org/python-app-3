@@ -1,6 +1,7 @@
 replicaCount: 1
-
 resources:
   requests:
     cpu: 60m
     memory: 60m
+image:
+  tag: 929e377edd6f99dc1c278cc13d5db9adc8132210
